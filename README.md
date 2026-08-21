@@ -1,3 +1,5 @@
+
+
 # morphoneme
 
 [English](README.md) | [简体中文](README_zh.md)
@@ -42,7 +44,7 @@ cd morphoneme
 pip install -e .
 ```
 
-If you are developing locally, you can build the database yourself from the raw TSV files:
+If you are developing locally, you can build the database yourself from the merged TSV file (`data/morphoneme.tsv`):
 
 ```bash
 python scripts/build_morphoneme_db.py
@@ -383,4 +385,3 @@ If you have any feature requests, bug reports, or suggestions, feel free to open
 ## License
 
 MIT
-
